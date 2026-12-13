@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UmbrellaTech | آمبرلاتک · آرمین</title>
+    <meta name="description" content="UmbrellaTech؛ طراحی و توسعه تجربه‌های دیجیتال، وب‌سایت‌های اختصاصی و ابزارهای تحت وب.">
+    <meta name="theme-color" content="#101012">
+    <meta property="og:title" content="UmbrellaTech | Digital Studio">
+    <meta property="og:description" content="طراحی و توسعه تجربه‌های دیجیتال زیر یک چتر.">
+    <meta property="og:type" content="website">
+
+    <!-- فونت‌ها -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&family=Chakra+Petch:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <!-- استایل اصلی -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== پس‌زمینه ماتریکسی ===== -->
+    <div class="grain"></div>
+    <canvas id="matrixRain"></canvas>
+    <div class="scanlines"></div>
+    <div class="scan-sweep"></div>
+    <div class="vignette"></div>
+    <div class="flicker"></div>
+
+    <!-- ===== هدر ===== -->
+    <header>
+        <div class="nav-wrap">
+            <div class="brand">
+                <img src="Logo1.png" alt="لوگوی UmbrellaTech" class="logo-img">
+                <span class="brand-name lat">Umbrella<span>Tech</span></span>
+            </div>
+            <button class="menu-btn" id="menuBtn" type="button" aria-label="باز کردن منو" aria-controls="nav" aria-expanded="false"><span></span></button>
+            <nav id="nav">
+                <ul>
+                    <li><a href="#home">خانه</a></li>
+                    <li><a href="#about">درباره من</a></li>
+                    <li><a href="#services">تخصص‌ها</a></li>
+                    <li><a href="#projects">پروژه‌ها</a></li>
+                    <li><a href="#project-status">وضعیت پروژه‌ها</a></li>
+                    <li><a href="#tech-lab">تعاملات زنده</a></li>
+                    <li><a href="#design-compare">آزمایشگاه طراحی</a></li>
+                    <li><a href="#project-archive">آرشیو</a></li>
+                    <li><a href="#process">فرآیند همکاری</a></li>
+                    <li><a href="#faq">سؤالات</a></li>
+                    <li><a href="#contact">تماس</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== محتوای اصلی ===== -->
+    <main id="home">
+        <!-- ===== بخش هیرو ===== -->
+        <section class="hero">
+            <div>
+                <span class="eyebrow lat" dir="ltr">UMBRELLA TECH // BY ARMIN</span>
+                <h1>توسعه، داده و الگوریتم،<br> زیر یک <em>چتر</em></h1>
+                <p class="lead">
+                    من آرمین هستم. فرانت‌اند، تحلیل داده، الگوریتم‌نویسی، پایگاه داده، مشاوره کامپیوتری و توسعه نرم‌افزار.
+                    هر آنچه برای یک پروژهٔ کامپیوتری نیاز دارید، زیر چتر UmbrellaTech قرار می‌گیرد.
+                </p>
+                <div class="terminal" id="terminal" aria-hidden="true"></div>
+                <div class="btn-row">
+                    <a href="#contact" class="btn btn-primary">درخواست مشاوره</a>
+                    <a href="#services" class="btn btn-ghost">مشاهده تخصص‌ها</a>
+                </div>
+            </div>
+            <div class="hero-emblem">
+                <div class="ring"></div>
+                <div class="ring r2"></div>
+                <svg class="biohazard" viewBox="0 0 100 100" aria-hidden="true">
+                    <g fill="none" stroke="currentColor" stroke-width="2.2">
+                        <circle cx="50" cy="50" r="6" />
+                        <circle cx="50" cy="28" r="12" />
+                        <circle cx="31" cy="61" r="12" />
+                        <circle cx="69" cy="61" r="12" />
+                        <path d="M50 40v-4M43 54l-3.4-2M60 54l3.4-2" />
+                    </g>
+                </svg>
+                <img src="Logo1.png" alt="لوگوی UmbrellaTech" class="logo-big">
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- ===== بخش درباره من ===== -->
+        <section id="about">
+            <div class="section-inner">
+                <div class="about-grid">
+                    <div data-reveal>
+                        <span class="tag">درباره من</span>
+                        <h2>آرمین؛ متخصص فرانت‌اند، داده و الگوریتم</h2>
+                        <p>
+                            من آرمین هستم. از همان روزهای اول، کدنویسی برایم بیش از یک شغل بود؛ یک سبک زندگی.
+                            مسلط به <strong>HTML، CSS، JavaScript</strong> و طراحی لندینگ‌های پیچیده و فرانت‌اند کامل.
+                            اما این پایان ماجرا نیست؛ به <strong>تحلیل داده و پایگاه‌های اطلاعاتی</strong> مسلطم و
+                            <strong>الگوریتم‌نویسی</strong> زبان دوم من است. <strong>نرم‌افزارهای ویندوزی</strong>،
+                            <strong>طراحی UI/UX</strong> و <strong>مشاوره کامپیوتری</strong> هم بخشی از تخصص‌های من هستند.
+                            هر پروژه‌ای که به کامپیوتر مربوط می‌شود، زیر چتر UmbrellaTech قرار می‌گیرد.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat"><b>+60</b><span>پروژهٔ تحویل‌شده</span></div>
+                            <div class="stat"><b>17</b><span>مدرک و گواهینامه</span></div>
+                            <div class="stat"><b>+85</b><span>مشتری راضی</span></div>
+                            <div class="stat"><b>1</b><span>توسعه‌دهنده، صفر واسطه</span></div>
+                        </div>
+                    </div>
+                    <div data-reveal>
+                        <span class="tag">چرا UmbrellaTech؟</span>
+                        <h2 style="font-size:22px;">معنی پشت نام UmbrellaTech</h2>
+                        <p>
+                            <strong style="color:var(--text)">UmbrellaTech</strong> = <strong style="color:var(--copper)">Umbrella</strong> (چتر) + <strong style="color:var(--copper)">Tech</strong> (تکنولوژی) = <strong style="color:var(--text)">چتر تکنولوژی</strong> (آمبرلاتک).<br><br>
+                            درست مثل یک چتر که در برابر باران از شما محافظت می‌کند، UmbrellaTech لایه‌ای از امنیت، کیفیت و پوشش کامل را دور پروژه‌های شما می‌کشد. کهربا در فرهنگ‌های مختلف نماد <strong style="color:var(--text)">حفاظت، ماندگاری و ارزش</strong> است و این همان چیزی است که من برای پروژه‌های شما به ارمغان می‌آورم.<br><br>
+                            <span style="color:var(--copper);">◆</span> <strong style="color:var(--text)">شفافیت:</strong> هر خط کد و هر تغییر برای شما قابل ردیابی است.<br>
+                            <span style="color:var(--copper);">◆</span> <strong style="color:var(--text)">چابکی:</strong> تحویل مرحله‌به‌مرحله، بدون غافلگیری در پایان پروژه.<br>
+                            <span style="color:var(--copper);">◆</span> <strong style="color:var(--text)">کیفیت:</strong> تمرکز بر تجربه کاربری، کارایی و بهینه‌سازی کدها.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- ===== بخش تخصص‌ها ===== -->
+        <section id="services">
+            <div class="section-inner">
+                <div class="section-head" data-reveal>
+                    <span class="tag">تخصص‌های من</span>
+                    <h2>ده حوزهٔ تخصصی</h2>
+                    <p>از خط اول کد تا مشاوره؛ هرچه نیاز دارید، زیر یک چتر.</p>
+                </div>
+                <div class="cards">
+                    <div class="card" data-idx="01" data-reveal>
+                        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9.5 12l1.8 1.8 3.2-3.6"/></svg>
+                        <h3>فرانت‌اند و لندینگ</h3>
+                        <p>طراحی و پیاده‌سازی لندینگ‌های پیچیده، سایت‌های شرکتی و فروشگاهی با HTML، CSS و JavaScript خالص.</p>
+                    </div>
+                    <div class="card" data-idx="02" data-reveal>
+                        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M8 21h8M12 17v4"/></svg>
+                        <h3>تحلیل داده</h3>
+                        <p>داشبوردهای تعاملی، گزارش‌گیری حرفه‌ای، مصورسازی داده و استخراج بینش از داده‌های خام.</p>
+                    </div>
+                    <div class="card" data-idx="03" data-reveal>
+                        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19V6a2 2 0 012-2h8l6 6v9a2 2 0 01-2 2H6a2 2 0 01-2-2z"/><path d="M14 4v6h6"/></svg>
+                        <h3>پایگاه داده</h3>
+                        <p>طراحی دیتابیس، بهینه‌سازی کوئری‌ها، مدیریت داده و یکپارچه‌سازی با سیستم‌های مختلف.</p>
+                    </div>
+                    <div class="card" data-idx="04" data-reveal>
+                        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 17a4 4 0 010-8 5 5 0 019.5-1.5A4 4 0 0118 17H6z"/></svg>
+                        <h3>الگوریتم‌نویسی</h3>
+                        <p>طراحی الگوریتم‌های کارآمد، حل مسائل پیچیده، بهینه‌سازی زمان و حافظه در کدها.</p>
+                    </div>
+                    <div class="card" data-idx="05" data-reveal>
+                        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+                        <h3>UI/UX Design</h3>
+                        <p>طراحی رابط کاربری، تجربه کاربری، وایرفریم، پروتوتایپ و تست کاربری برای محصولات دیجیتال.</p>
+                    </div>
+                    <div class="card" data-idx="06" data-reveal>
+                        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                        <h3>نرم‌افزار ویندوز</h3>
+                        <p>توسعهٔ اپلیکیشن‌های دسکتاپ، ابزارهای سیستمی و نرم‌افزارهای مدیریتی برای ویندوز.</p>
+                    </div>
+                    <div class="card" data-idx="07" data-reveal>
+                        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+                        <h3>DevOps و استقرار</h3>
+                        <p>راه‌اندازی سرور، استقرار پروژه‌ها، مدیریت دامنه و هاست، خودکارسازی فرایندهای توسعه.</p>
+                    </div>
+                    <div class="card" data-idx="08" data-reveal>
+                        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2a10 10 0 100 20 10 10 0 000-20z"/><path d="M12 6v6l4 2"/></svg>
+                        <h3>تحلیل سیستم‌ها</h3>
+                        <p>بررسی معماری سیستم‌ها، تحلیل نیازمندی‌ها، ارزیابی کارایی و ارائه راهکارهای بهینه‌سازی.</p>
+                    </div>
+                    <div class="card" data-idx="09" data-reveal>
+                        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+                        <h3>مشاوره کامپیوتری</h3>
+                        <p>مشاوره شبکه، مشاوره امنیت (بدون اجرا)، مشاوره زیرساخت، انتخاب بهترین راهکار فنی و معماری.</p>
+                    </div>
+                    <div class="card" data-idx="10" data-reveal>
+                        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+                        <h3>پشتیبانی و عیب‌یابی</h3>
+                        <p>رفع باگ، عیب‌یابی سیستم‌ها، بهینه‌سازی کد و پشتیبانی فنی پس از تحویل پروژه.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- ===== بخش پروژه‌ها ===== -->
+        <section id="projects">
+            <div class="section-inner">
+                <div class="section-head" data-reveal>
+                    <span class="tag">نمونه پروژه‌ها</span>
+                    <h2>پروژه‌های منتخب</h2>
+                    <p>گزیده‌ای از وب‌سایت‌ها و پروژه‌های طراحی و توسعه‌شده.</p>
+                </div>
+                <div class="project-filters" role="group" aria-label="فیلتر پروژه‌ها">
+                    <button class="filter-chip active" type="button" data-filter="all" aria-pressed="true">همه پروژه‌ها</button>
+                    <button class="filter-chip" type="button" data-filter="cafe" aria-pressed="false">کافه و رستوران</button>
+                    <button class="filter-chip" type="button" data-filter="food" aria-pressed="false">صنایع غذایی</button>
+                    <button class="filter-chip" type="button" data-filter="jewelry" aria-pressed="false">طلا و جواهر</button>
+                    <button class="filter-chip" type="button" data-filter="software" aria-pressed="false">نرم‌افزار تجاری</button>
+                    <button class="filter-chip" type="button" data-filter="tools" aria-pressed="false">ابزار و بهره‌وری</button>
+                    <button class="filter-chip" type="button" data-filter="ui" aria-pressed="false">UI/UX</button>
+                    <button class="filter-chip" type="button" data-filter="business" aria-pressed="false">شرکتی و خدماتی</button>
+                    <button class="filter-chip" type="button" data-filter="health" aria-pressed="false">سلامت و پزشکی</button>
+                    <button class="filter-chip" type="button" data-filter="other" aria-pressed="false">سایر</button>
+                </div>
+                <p class="filter-count" id="filterCount" aria-live="polite"></p>
+                <div class="projects-grid">
+                    <div class="project-card" data-category="business" data-reveal>
+                        <div class="project-icon project-logo rig-logo" aria-label="لوگوی ریگ ریزان پارس">
+                            <svg viewBox="0 0 64 64" role="img" aria-hidden="true">
+                                <path d="M7 45 22 19l9 15 8-13 18 24H7Z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>
+                                <path d="M9 51h46M17 45l7-12 7 12M38 45l5-8 7 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                                <path d="M12 13h40" stroke="var(--cyan)" stroke-width="3" stroke-linecap="round"/>
+                            </svg><span>RRP</span>
+                        </div>
+                        <span class="project-badge">طراحی سایت شرکتی</span>
+                        <h3>ریگ ریزان پارس</h3>
+                        <p>وب‌سایت شرکتی پیمانکار راه‌سازی و پروژه‌های عمرانی با معرفی خدمات، سوابق و راه‌های ارتباطی.</p>
+                        <a href="https://ezrael-47.github.io/rigrizanpars-website/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </div>
+                    <div class="project-card" data-category="business" data-reveal>
+                        <div class="project-icon project-logo codelearn-logo" aria-label="لوگوی کدلرن">
+                            <svg viewBox="0 0 64 64" role="img" aria-hidden="true">
+                                <path d="m23 17-15 15 15 15M41 17l15 15-15 15M36 10 28 54" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg><span>CODELEARN</span>
+                        </div>
+                        <span class="project-badge">توسعه و طراحی دیجیتال</span>
+                        <h3>کُد لِرن | CodeLearn</h3>
+                        <p>وب‌سایت استودیو خلاقیت و توسعه نرم‌افزار با معرفی خدمات طراحی وب، اپلیکیشن و طراحی محصول.</p>
+                        <a href="https://ezrael-47.github.io/CODELEARN/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </div>
+                    <div class="project-card" data-category="cafe" data-reveal>
+                        <div class="project-icon project-logo piano-logo" aria-label="لوگوی کافه پیانو">
+                            <svg viewBox="0 0 64 64" role="img" aria-hidden="true">
+                                <rect x="8" y="15" width="48" height="34" rx="3" fill="none" stroke="currentColor" stroke-width="3"/>
+                                <path d="M16 15v20h7V15m9 0v20h7V15m9 0v20h7V15M12 39h40" fill="none" stroke="var(--cyan)" stroke-width="3"/>
+                                <path d="M45 8c0-4 7-4 7 1 0 4-7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg><span>CAFE PIANO</span>
+                        </div>
+                        <span class="project-badge">وب‌سایت کافه</span>
+                        <h3>کافه پیانو</h3>
+                        <p>تجربه‌ای گرم و تعاملی برای کافه با منوی دیجیتال، بخش موسیقی و پیانوی قابل نواختن.</p>
+                        <a href="https://ezrael-47.github.io/CAFE-PIANO/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </div>
+                    <div class="project-card" data-category="ui" data-reveal>
+                        <div class="project-icon">Win<span>95</span></div>
+                        <span class="project-badge">UI/UX</span>
+                        <h3>Windows 95</h3>
+                        <p>بازسازی رابط کاربری ویندوز ۹۵ با دسکتاپ، پوشه‌ها و اپلیکیشن‌های کلاسیک.</p>
+                        <a href="https://ezrael-47.github.io/windows-95/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </div>
+                    <div class="project-card" data-category="ui" data-reveal>
+                        <div class="project-icon">Palm<span>Pilot</span></div>
+                        <span class="project-badge">UI/UX</span>
+                        <h3>Palm Pilot</h3>
+                        <p>شبیه‌سازی دستگاه پالم‌پایلوت با نمایش اطلاعات و منوهای لمسی.</p>
+                        <a href="https://ezrael-47.github.io/palm-pilot/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </div>
+                    <div class="project-card" data-category="tools" data-reveal>
+                        <div class="project-icon">Pomo<span>Timer</span></div>
+                        <span class="project-badge">JavaScript</span>
+                        <h3>Pomodoro Timer</h3>
+                        <p>تایمر مدیریت زمان با تکنیک پومودورو و لیست وظایف (Todo List).</p>
+                        <a href="https://ezrael-47.github.io/pomodoro-timer/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </div>
+                    <div class="project-card" data-category="tools" data-reveal>
+                        <div class="project-icon">Resume<span>Builder</span></div>
+                        <span class="project-badge">ابزار</span>
+                        <h3>Persian Resume Builder</h3>
+                        <p>ابزار ساخت رزومه حرفه‌ای به فارسی با قالب‌های متنوع و امکان خروجی PDF.</p>
+                        <a href="https://ezrael-47.github.io/Persian-Resume-Builder/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </div>
+                    <div class="project-card" data-category="cafe" data-reveal>
+                        <div class="project-icon">Cafe<span>Yakuza</span></div>
+                        <span class="project-badge">وب‌سایت کافه</span>
+                        <h3>Cafe Yakuza</h3>
+                        <p>وب‌سایت معرفی کافه با تمرکز بر هویت بصری مجموعه و ارائه اطلاعات موردنیاز مخاطبان.</p>
+                        <a href="https://cafeyakuza.ir/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </div>
+                    <div class="project-card" data-category="cafe" data-reveal>
+                        <div class="project-icon">Cafe<span>Kafka</span></div>
+                        <span class="project-badge">وب‌سایت کافه</span>
+                        <h3>Cafe Kafka</h3>
+                        <p>منوی فصلی کافه با بیش از ۴۰ آیتم در دسته‌بندی‌های قهوه، نوشیدنی سرد، چای و دمنوش، شیرینی و صبحانه.</p>
+                        <a href="https://ezrael-47.github.io/cafe-kafka/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </div>
+                    <div class="project-card" data-category="cafe" data-reveal>
+                        <div class="project-icon">Cafe<span>Hatch</span></div>
+                        <span class="project-badge">وب‌سایت کافه</span>
+                        <h3>Cafe Hatch</h3>
+                        <p>وب‌سایت منوی کافه با دسته‌بندی محصولات، جست‌وجوی آیتم‌ها و نمایش پیشنهاد ویژه.</p>
+                        <a href="https://ezrael-47.github.io/cafe-hatch/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </div>
+                    <div class="project-card" data-category="cafe" data-reveal>
+                        <div class="project-icon">Cafe<span>Darchin</span></div>
+                        <span class="project-badge">وب‌سایت کافه</span>
+                        <h3>Cafe Darchin</h3>
+                        <p>وب‌سایت کافه با معرفی مجموعه، پیشنهاد روز و منوی دسته‌بندی‌شدهٔ قهوه‌های گرم، نوشیدنی‌های سرد و شیرینی.</p>
+                        <a href="https://ezrael-47.github.io/cafe-Darchin/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </div>
+                    <div class="project-card" data-category="cafe" data-reveal>
+                        <div class="project-icon">Cafe<span>Chelikat</span></div>
+                        <span class="project-badge">وب‌سایت کافه</span>
+                        <h3>Cafe Chelikat</h3>
+                        <p>منوی دیجیتال کافه با دسته‌بندی محصولات، جست‌وجوی سریع و معرفی پیشنهادهای ویژه و ترکیب‌های پیشنهادی.</p>
+                        <a href="https://ezrael-47.github.io/cafe-chelikat/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </div>
+                    <div class="project-card" data-category="cafe" data-reveal>
+                        <div class="project-icon">Cafe<span>Ako</span></div>
+                        <span class="project-badge">وب‌سایت کافه</span>
+                        <h3>Cafe Ako</h3>
+                        <p>وب‌سایت معرفی کافه با روایت داستان مجموعه و منوی دسته‌بندی‌شدهٔ قهوه، نوشیدنی سرد، چای، دمنوش، کیک و صبحانه.</p>
+                        <a href="https://ezrael-47.github.io/cafe-ako/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </div>
+                    <div class="project-card" data-category="tools" data-reveal>
+                        <div class="project-icon">Aura</div>
+                        <span class="project-badge">وب‌سایت</span>
+                        <h3>Aura</h3>
+                        <p>رابط کاربری ثبت‌نام و ورود کاربران با فرم ایجاد حساب و امکان ورود از طریق ایمیل یا شماره موبایل.</p>
+                        <a href="https://ezrael-47.github.io/Aura/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </div>
+                    <div class="project-card" data-category="tools" data-reveal>
+                        <div class="project-icon">Focus<span>Flow</span></div>
+                        <span class="project-badge">ابزار</span>
+                        <h3>FocusFlow</h3>
+                        <p>ابزار مدیریت تمرکز و وظایف با تایمر قابل تنظیم، یادداشت‌ها، گزارش روزانه و صداهای محیطی.</p>
+                        <a href="https://ezrael-47.github.io/FocusFlow/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </div>
+
+                    <article class="project-card added-project" data-category="cafe" data-reveal>
+                        <div class="project-icon project-wordmark"><span>Cafe</span><b>Vanak</b></div>
+                        <span class="project-badge">کافه و رستوران</span>
+                        <h3>Cafe Vanak</h3>
+                        <p>وب‌سایت کافه با هویت بصری اختصاصی و ارائه اطلاعات مجموعه.</p>
+                        <a href="https://ezrael-47.github.io/cafe-vanak/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </article>
+                    <article class="project-card added-project" data-category="software" data-reveal>
+                        <div class="project-icon project-wordmark"><span>ZARNAGAR</span><b></b></div>
+                        <span class="project-badge">نرم‌افزار تجاری</span>
+                        <h3>ZARNAGAR</h3>
+                        <p>وب‌سایت معرفی نرم‌افزار مدیریت طلافروشی زرنگار.</p>
+                        <a href="https://ezrael-47.github.io/ZARNAGAR_Official_Website/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </article>
+                    <article class="project-card added-project" data-category="food" data-reveal>
+                        <div class="project-icon project-wordmark"><span>LAMZI</span><b>Digital Menu 2</b></div>
+                        <span class="project-badge">صنایع غذایی</span>
+                        <h3>LAMZI Digital Menu 2</h3>
+                        <p>نسخه دوم منوی دیجیتال لمزی برای مرور دسته‌بندی محصولات و اطلاعات منو.</p>
+                        <a href="https://ezrael-47.github.io/LAMZI-DIGITAL-MENU-2/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </article>
+                    <article class="project-card added-project" data-category="food" data-reveal>
+                        <div class="project-icon project-wordmark"><span>Baklava</span><b>Site</b></div>
+                        <span class="project-badge">صنایع غذایی</span>
+                        <h3>Baklava Site</h3>
+                        <p>وب‌سایت حوزه شیرینی و باقلوا با تمرکز بر معرفی محصولات.</p>
+                        <a href="https://ezrael-47.github.io/baklava-site/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </article>
+                    <article class="project-card added-project" data-category="jewelry" data-reveal>
+                        <div class="project-icon project-wordmark"><span>Mashahir</span><b>Gold 1</b></div>
+                        <span class="project-badge">طلا و جواهر</span>
+                        <h3>Mashahir Gold 1</h3>
+                        <p>نسخه‌ای از مجموعه صفحات وب مشاهیر گلد؛ برای مشاهده جزئیات به نسخه زنده مراجعه کنید.</p>
+                        <a href="https://ezrael-47.github.io/mashahirgold-1/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </article>
+                    <article class="project-card added-project" data-category="jewelry" data-reveal>
+                        <div class="project-icon project-wordmark"><span>Mashahir</span><b>Gold 2</b></div>
+                        <span class="project-badge">طلا و جواهر</span>
+                        <h3>Mashahir Gold 2</h3>
+                        <p>نسخه‌ای از مجموعه صفحات وب مشاهیر گلد؛ برای مشاهده جزئیات به نسخه زنده مراجعه کنید.</p>
+                        <a href="https://ezrael-47.github.io/mashahirgold-2/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </article>
+                    <article class="project-card added-project" data-category="jewelry" data-reveal>
+                        <div class="project-icon project-wordmark"><span>Mashahir</span><b>Gold 3</b></div>
+                        <span class="project-badge">طلا و جواهر</span>
+                        <h3>Mashahir Gold 3</h3>
+                        <p>نسخه‌ای از مجموعه صفحات وب مشاهیر گلد؛ برای مشاهده جزئیات به نسخه زنده مراجعه کنید.</p>
+                        <a href="https://ezrael-47.github.io/mashahirgold-3/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </article>
+                    <article class="project-card added-project" data-category="jewelry" data-reveal>
+                        <div class="project-icon project-wordmark"><span>Mashahir</span><b>Gold 4</b></div>
+                        <span class="project-badge">طلا و جواهر</span>
+                        <h3>Mashahir Gold 4</h3>
+                        <p>نسخه‌ای از مجموعه صفحات وب مشاهیر گلد؛ برای مشاهده جزئیات به نسخه زنده مراجعه کنید.</p>
+                        <a href="https://ezrael-47.github.io/mashahirgold-4/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </article>
+                    <article class="project-card added-project" data-category="jewelry" data-reveal>
+                        <div class="project-icon project-wordmark"><span>Mashahir</span><b>Gold 5</b></div>
+                        <span class="project-badge">طلا و جواهر</span>
+                        <h3>Mashahir Gold 5</h3>
+                        <p>نسخه‌ای از مجموعه صفحات وب مشاهیر گلد؛ برای مشاهده جزئیات به نسخه زنده مراجعه کنید.</p>
+                        <a href="https://ezrael-47.github.io/mashahirgold-5/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </article>
+                    <article class="project-card added-project" data-category="jewelry" data-reveal>
+                        <div class="project-icon project-wordmark"><span>Mashahir</span><b>Gold 6</b></div>
+                        <span class="project-badge">طلا و جواهر</span>
+                        <h3>Mashahir Gold 6</h3>
+                        <p>نسخه‌ای از مجموعه صفحات وب مشاهیر گلد؛ برای مشاهده جزئیات به نسخه زنده مراجعه کنید.</p>
+                        <a href="https://ezrael-47.github.io/mashahirgold-6/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </article>
+                    <article class="project-card added-project" data-category="jewelry" data-reveal>
+                        <div class="project-icon project-wordmark"><span>Mashahir</span><b>Gold 7</b></div>
+                        <span class="project-badge">طلا و جواهر</span>
+                        <h3>Mashahir Gold 7</h3>
+                        <p>نسخه‌ای از مجموعه صفحات وب مشاهیر گلد؛ برای مشاهده جزئیات به نسخه زنده مراجعه کنید.</p>
+                        <a href="https://ezrael-47.github.io/mashahirgold-7/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </article>
+                    <article class="project-card added-project" data-category="jewelry" data-reveal>
+                        <div class="project-icon project-wordmark"><span>Mashahir</span><b>Gold 8</b></div>
+                        <span class="project-badge">طلا و جواهر</span>
+                        <h3>Mashahir Gold 8</h3>
+                        <p>نسخه‌ای از مجموعه صفحات وب مشاهیر گلد؛ برای مشاهده جزئیات به نسخه زنده مراجعه کنید.</p>
+                        <a href="https://ezrael-47.github.io/mashahirgold-8/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </article>
+                    <article class="project-card added-project" data-category="jewelry" data-reveal>
+                        <div class="project-icon project-wordmark"><span>Mashahir</span><b>Gold 9</b></div>
+                        <span class="project-badge">طلا و جواهر</span>
+                        <h3>Mashahir Gold 9</h3>
+                        <p>نسخه‌ای از مجموعه صفحات وب مشاهیر گلد؛ برای مشاهده جزئیات به نسخه زنده مراجعه کنید.</p>
+                        <a href="https://ezrael-47.github.io/mashahirgold-9/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </article>
+                    <article class="project-card added-project" data-category="jewelry" data-reveal>
+                        <div class="project-icon project-wordmark"><span>Mashahir</span><b>Gold 10</b></div>
+                        <span class="project-badge">طلا و جواهر</span>
+                        <h3>Mashahir Gold 10</h3>
+                        <p>نسخه‌ای از مجموعه صفحات وب مشاهیر گلد؛ برای مشاهده جزئیات به نسخه زنده مراجعه کنید.</p>
+                        <a href="https://ezrael-47.github.io/mashahirgold-10/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </article>
+                    <article class="project-card added-project" data-category="health" data-reveal>
+                        <div class="project-icon project-wordmark"><span>Shahda</span><b>Dental</b></div>
+                        <span class="project-badge">سلامت و پزشکی</span>
+                        <h3>Shahda Dental</h3>
+                        <p>وب‌سایت معرفی خدمات کلینیک دندانپزشکی شهدا.</p>
+                        <a href="https://ezrael-47.github.io/Shahda-Dental/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </article>
+                    <article class="project-card added-project" data-category="other" data-reveal>
+                        <div class="project-icon project-wordmark"><span>NEXORA</span><b></b></div>
+                        <span class="project-badge">سایر</span>
+                        <h3>NEXORA</h3>
+                        <p>پروژه دیجیتال NEXORA؛ جزئیات قابلیت‌ها از نسخه زنده قابل بررسی است.</p>
+                        <a href="https://ezrael-47.github.io/NEXORA/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </article>
+                    <article class="project-card added-project" data-category="food" data-reveal>
+                        <div class="project-icon project-wordmark"><span>LAMZI</span><b>Digital Menu 1</b></div>
+                        <span class="project-badge">صنایع غذایی</span>
+                        <h3>LAMZI Digital Menu 1</h3>
+                        <p>منوی دیجیتال بستنی لمزی با دسته‌بندی محصولات و دسترسی از طریق QR Code.</p>
+                        <a href="https://ezrael-47.github.io/LAMZI-DIGITAL-MENU-1/" target="_blank" rel="noopener noreferrer" class="project-link">مشاهده پروژه</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+
+        <div class="divider"></div>
+
+        <section id="project-status">
+          <div class="section-inner">
+            <div class="section-head" data-reveal><span class="tag">PROJECT STATUS</span><h2>وضعیت و دسترسی پروژه‌ها</h2><p>وضعیت نمایش در پورتفولیو؛ این برچسب‌ها درباره وضعیت قرارداد یا توسعه مشتریان ادعایی نمی‌کنند.</p></div>
+            <div class="status-grid">
+              <article class="status-card" data-reveal><span class="status-dot is-listed"></span><div><b>ثبت‌شده در نمونه‌کارها</b><p>پروژه‌هایی که در فهرست عمومی UmbrellaTech معرفی شده‌اند.</p></div><strong>PORTFOLIO</strong></article>
+              <article class="status-card" data-reveal><span class="status-dot is-link"></span><div><b>دارای لینک مشاهده</b><p>برای این موارد، نشانی مشاهده در کارت پروژه درج شده است؛ دسترس‌پذیری مقصد ممکن است تغییر کند.</p></div><strong>LINK PROVIDED</strong></article>
+              <article class="status-card" data-reveal><span class="status-dot is-archive"></span><div><b>نسخه‌های آرشیوی</b><p>نسخه‌های متعدد یک خانواده پروژه برای مرور و مقایسه نگهداری شده‌اند.</p></div><strong>ARCHIVE</strong></article>
+            </div>
+          </div>
+        </section>
+
+        <div class="divider"></div>
+        <section id="design-compare">
+          <div class="section-inner">
+            <div class="section-head" data-reveal><span class="tag">DESIGN EXPLORER</span><h2>مقایسه رویکردهای طراحی</h2><p>یک نمونه مفهومی را بین دو زبان بصری متفاوت تغییر دهید؛ این‌ها نمونه آزمایشی‌اند، نه نسخه‌های قبلی یک پروژه مشتری.</p></div>
+            <div class="compare-shell" data-reveal>
+              <div class="compare-controls" role="group" aria-label="انتخاب رویکرد طراحی">
+                <button class="filter-chip active" type="button" data-design="minimal" aria-pressed="true">مینیمال</button>
+                <button class="filter-chip" type="button" data-design="expressive" aria-pressed="false">نمایشی</button>
+              </div>
+              <article class="design-preview minimal-preview" id="designPreview">
+                <div class="preview-top"><span class="lat">STUDIO / 01</span><span class="preview-status">DIGITAL PRODUCT</span></div>
+                <div class="preview-body"><span class="preview-overline">A CLEARER WAY TO WORK</span><h3>Less noise.<br><em>More focus.</em></h3><p>یک رابط ساده و منظم برای برجسته‌کردن محتوا و اقدام اصلی.</p><button type="button" class="preview-action">مشاهده جزئیات <span>↗</span></button></div>
+                <div class="preview-foot"><span>LAYOUT STUDY</span><span>01 — 02</span></div>
+              </article>
+              <p class="compare-caption" id="compareCaption" aria-live="polite">رویکرد مینیمال: فضای خالی بیشتر، سلسله‌مراتب روشن و تمرکز بر محتوا.</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="divider"></div>
+        <section id="tech-lab">
+          <div class="section-inner">
+            <div class="section-head" data-reveal><span class="tag">INTERACTION LAB</span><h2>تعاملات زنده</h2><p>چند نمونه کوچک برای تجربه مستقیم رفتار رابط کاربری؛ بدون ارسال اطلاعات یا ذخیره‌سازی.</p></div>
+            <div class="lab-grid">
+              <article class="lab-card" data-reveal><span class="lab-index">01 / MICRO INTERACTION</span><h3>دکمه تعاملی</h3><p>برای مشاهده بازخورد کلیک، دکمه را امتحان کنید.</p><button type="button" class="btn btn-primary" id="labCounter">کلیک کن <span id="labCount">۰</span></button></article>
+              <article class="lab-card" data-reveal><span class="lab-index">02 / ACCORDION</span><h3>پنل بازشونده</h3><p>یک الگوی رایج برای نمایش تدریجی اطلاعات.</p><details class="lab-details"><summary>چرا از این الگو استفاده می‌شود؟</summary><p>برای کاهش شلوغی صفحه و نمایش جزئیات در زمان نیاز کاربر.</p></details></article>
+              <article class="lab-card" data-reveal><span class="lab-index">03 / LIVE FEEDBACK</span><h3>وضعیت انتخاب</h3><p>انتخاب کنید تا بازخورد رابط تغییر کند.</p><div class="lab-choice" role="group" aria-label="انتخاب وضعیت"><button type="button" class="filter-chip active" data-lab-state="ready" aria-pressed="true">آماده</button><button type="button" class="filter-chip" data-lab-state="review" aria-pressed="false">در بررسی</button></div><output id="labState" class="lab-state" aria-live="polite">وضعیت انتخاب‌شده: آماده</output></article>
+            </div>
+          </div>
+        </section>
+
+        <div class="divider"></div>
+        <section id="project-archive">
+          <div class="section-inner">
+            <div class="section-head" data-reveal><span class="tag">PROJECT ARCHIVE</span><h2>آرشیو نسخه‌ها</h2><p>نسخه‌های ثبت‌شده از مجموعه Mashahir Gold در یک نمای فشرده؛ هر لینک به نمونه مربوط به خودش می‌رود.</p></div>
+            <div class="archive-panel" data-reveal>
+              <div class="archive-heading"><div><span class="lat">SERIES / MASHahir GOLD</span><h3>مجموعه صفحات مشاهیر گلد</h3></div><span class="archive-count">10 ITEMS</span></div>
+              <div class="archive-list">
+                <a href="https://ezrael-47.github.io/mashahirgold-1/" target="_blank" rel="noopener noreferrer"><span>01</span><b>Mashahir Gold 1</b><i>مشاهده ↗</i></a>
+                <a href="https://ezrael-47.github.io/mashahirgold-2/" target="_blank" rel="noopener noreferrer"><span>02</span><b>Mashahir Gold 2</b><i>مشاهده ↗</i></a>
+                <a href="https://ezrael-47.github.io/mashahirgold-3/" target="_blank" rel="noopener noreferrer"><span>03</span><b>Mashahir Gold 3</b><i>مشاهده ↗</i></a>
+                <a href="https://ezrael-47.github.io/mashahirgold-4/" target="_blank" rel="noopener noreferrer"><span>04</span><b>Mashahir Gold 4</b><i>مشاهده ↗</i></a>
+                <a href="https://ezrael-47.github.io/mashahirgold-5/" target="_blank" rel="noopener noreferrer"><span>05</span><b>Mashahir Gold 5</b><i>مشاهده ↗</i></a>
+                <a href="https://ezrael-47.github.io/mashahirgold-6/" target="_blank" rel="noopener noreferrer"><span>06</span><b>Mashahir Gold 6</b><i>مشاهده ↗</i></a>
+                <a href="https://ezrael-47.github.io/mashahirgold-7/" target="_blank" rel="noopener noreferrer"><span>07</span><b>Mashahir Gold 7</b><i>مشاهده ↗</i></a>
+                <a href="https://ezrael-47.github.io/mashahirgold-8/" target="_blank" rel="noopener noreferrer"><span>08</span><b>Mashahir Gold 8</b><i>مشاهده ↗</i></a>
+                <a href="https://ezrael-47.github.io/mashahirgold-9/" target="_blank" rel="noopener noreferrer"><span>09</span><b>Mashahir Gold 9</b><i>مشاهده ↗</i></a>
+                <a href="https://ezrael-47.github.io/mashahirgold-10/" target="_blank" rel="noopener noreferrer"><span>10</span><b>Mashahir Gold 10</b><i>مشاهده ↗</i></a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="divider"></div>
+        <section id="service-model">
+          <div class="section-inner">
+            <div class="section-head" data-reveal><span class="tag">مدل همکاری</span><h2>راهکار متناسب با نیاز پروژه</h2><p>به‌جای تعرفه ثابت، محدوده همکاری بر اساس هدف و پیچیدگی هر پروژه مشخص می‌شود.</p></div>
+            <div class="cards service-model-grid">
+              <article class="card" data-reveal><span class="model-index">01 / STARTER</span><h3>Starter</h3><p>برای حضور آنلاین اولیه، صفحات معرفی و نیازهای مشخص و محدود.</p></article>
+              <article class="card" data-reveal><span class="model-index">02 / PROFESSIONAL</span><h3>Professional</h3><p>برای کسب‌وکارهایی که به تجربه کاربری اختصاصی، بخش‌های متنوع و تعاملات بیشتر نیاز دارند.</p></article>
+              <article class="card" data-reveal><span class="model-index">03 / CUSTOM</span><h3>Custom</h3><p>برای پروژه‌های خاص، ابزارهای تحت وب و نیازمندی‌هایی که راهکار آماده پاسخ‌گوی آن‌ها نیست.</p></article>
+            </div>
+            <p class="no-price-note">هزینه و محدوده نهایی پس از بررسی نیازمندی‌ها و توافق طرفین تعیین می‌شود.</p>
+          </div>
+        </section>
+
+        <div class="divider"></div>
+        <section id="process">
+          <div class="section-inner">
+            <div class="section-head" data-reveal><span class="tag">نحوه همکاری</span><h2>از ایده تا تحویل</h2><p>مسیر پروژه شفاف و مرحله‌به‌مرحله پیش می‌رود.</p></div>
+            <div class="process-track">
+              <article data-reveal><b>01</b><h3>شناخت نیاز</h3><p>هدف، مخاطب و مسئله اصلی پروژه مشخص می‌شود.</p></article>
+              <article data-reveal><b>02</b><h3>تعریف محدوده</h3><p>امکانات، زمان‌بندی و محدوده همکاری بررسی و توافق می‌شود.</p></article>
+              <article data-reveal><b>03</b><h3>طراحی و توسعه</h3><p>رابط کاربری و قابلیت‌های مورد توافق پیاده‌سازی می‌شوند.</p></article>
+              <article data-reveal><b>04</b><h3>بازبینی و تحویل</h3><p>خروجی بررسی، اصلاحات توافق‌شده اعمال و پروژه تحویل می‌شود.</p></article>
+            </div>
+          </div>
+        </section>
+
+        <div class="divider"></div>
+        <section id="technology">
+          <div class="section-inner">
+            <div class="section-head" data-reveal><span class="tag">ابزارها و فناوری‌ها</span><h2>پشته توسعه</h2><p>فناوری‌ها و ابزارهایی که در فرایند طراحی و توسعه وب به کار می‌روند.</p></div>
+            <div class="tech-list" data-reveal><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>React</span><span>Node.js</span><span>Bootstrap</span><span>GitHub</span><span>Figma</span></div>
+          </div>
+        </section>
+
+        <div class="divider"></div>
+        <section id="journal">
+          <div class="section-inner">
+            <div class="section-head" data-reveal><span class="tag">DESIGN JOURNAL</span><h2>دفترچه طراحی</h2><p>یادداشت‌هایی درباره تصمیم‌های طراحی، تجربه کاربری و ساخت محصولات دیجیتال.</p></div>
+            <div class="cards journal-grid">
+              <article class="card" data-reveal><span class="journal-kicker">DIGITAL PRESENCE</span><h3>وب‌سایت چه نقشی در اعتبار کسب‌وکار دارد؟</h3><p>وب‌سایت می‌تواند مرجع رسمی اطلاعات، خدمات و راه‌های ارتباطی یک مجموعه باشد؛ به شرط آنکه به‌روز و قابل استفاده طراحی شود.</p></article>
+              <article class="card" data-reveal><span class="journal-kicker">MENU EXPERIENCE</span><h3>منوی دیجیتال یا فایل PDF؟</h3><p>منوی تحت وب امکان دسته‌بندی، جست‌وجو و به‌روزرسانی ساده‌تر را فراهم می‌کند؛ انتخاب نهایی به نیاز و زیرساخت کسب‌وکار بستگی دارد.</p></article>
+              <article class="card" data-reveal><span class="journal-kicker">UX DESIGN</span><h3>چرا تجربه موبایل اهمیت دارد؟</h3><p>ساختار خوانا، سرعت مناسب و مسیرهای واضح در موبایل، دسترسی مخاطب به اطلاعات و اقدام موردنظر را ساده‌تر می‌کند.</p></article>
+            </div>
+          </div>
+        </section>
+
+        <div class="divider"></div>
+        <div class="divider"></div>
+        <section id="faq">
+          <div class="section-inner">
+            <div class="section-head" data-reveal><span class="tag">FAQ</span><h2>سؤالات پرتکرار</h2><p>پاسخ کوتاه به پرسش‌هایی که معمولاً پیش از شروع همکاری مطرح می‌شوند.</p></div>
+            <div class="faq-list" data-reveal>
+              <details><summary>طراحی سایت چقدر زمان می‌برد؟</summary><p>زمان به تعداد صفحات، امکانات، آماده‌بودن محتوا و پیچیدگی پروژه بستگی دارد؛ پس از بررسی نیازمندی‌ها زمان‌بندی اعلام می‌شود.</p></details>
+              <details><summary>هزینه طراحی چگونه مشخص می‌شود؟</summary><p>تعرفه ثابت عمومی در سایت درج نمی‌شود. محدوده و هزینه پس از شناخت نیازها و توافق درباره امکانات مشخص خواهد شد.</p></details>
+              <details><summary>آیا سایت روی موبایل هم درست نمایش داده می‌شود؟</summary><p>طراحی واکنش‌گرا بخشی از معیارهای تحویل است و صفحات باید در اندازه‌های مختلف بررسی شوند.</p></details>
+              <details><summary>آیا بعد از تحویل امکان ویرایش محتوا وجود دارد؟</summary><p>روش ویرایش به ساختار فنی پروژه بستگی دارد. امکان ویرایش و سطح دسترسی باید در محدوده همکاری مشخص شود.</p></details>
+              <details><summary>آیا پشتیبانی بعد از تحویل ارائه می‌شود؟</summary><p>نوع و مدت پشتیبانی بر اساس توافق پروژه تعیین می‌شود و باید در پیشنهاد همکاری شفاف باشد.</p></details>
+              <details><summary>آیا امکان توسعه سایت در آینده وجود دارد؟</summary><p>در صورت طراحی معماری مناسب و مشخص‌بودن نیازهای جدید، توسعه مرحله‌ای قابل بررسی است.</p></details>
+              <details><summary>آیا می‌توان سایت را به دامنه اختصاصی متصل کرد؟</summary><p>بله؛ اتصال دامنه و تنظیمات میزبانی بر اساس سرویس انتخاب‌شده و دسترسی‌های موجود انجام می‌شود.</p></details>
+              <details><summary>آیا امکان طراحی منوی دیجیتال QR وجود دارد؟</summary><p>بله؛ منوی تحت وب با دسته‌بندی محصولات و دسترسی از طریق QR قابل طراحی است. امکانات مدیریت قیمت باید جداگانه بررسی شوند.</p></details>
+            </div>
+          </div>
+        </section>
+
+                <!-- ===== بخش تماس ===== -->
+        <section id="contact">
+            <div class="section-inner">
+                <div class="section-head" data-reveal>
+                    <span class="tag">تماس با من</span>
+                    <h2>بیایید هم‌کلام شویم</h2>
+                    <p>از طریق تماس، واتس‌اپ یا تلگرام در دسترس هستم.</p>
+                </div>
+
+                <div class="contact-wrap" data-reveal>
+                    <div class="contact-card">
+                        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .3 2 .7 3a2 2 0 01-.4 2.1L8 10.3a16 16 0 006 6l1.5-1.5a2 2 0 012.1-.4c1 .4 2 .6 3 .7a2 2 0 011.7 2z"/></svg>
+                        <div>
+                            <h4>شمارهٔ تماس</h4>
+                            <a class="val lat" dir="ltr" href="tel:+989010679295">+98&nbsp;901&nbsp;067&nbsp;9295</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== فوتر ===== -->
+    <footer>
+        <div class="footer-wrap">
+            <div class="foot-brand">
+                <img src="Logo1.png" alt="لوگوی UmbrellaTech" class="logo-img">
+                <span class="brand-name lat">Umbrella<span>Tech</span></span>
+            </div>
+            <div class="foot-links">
+                <a href="https://github.com/ezrael-47" target="_blank"><i class="fab fa-github"></i> گیت‌هاب</a>
+                <a href="https://t.me/Armin_471" target="_blank"><i class="fab fa-telegram"></i> تلگرام</a>
+            </div>
+        </div>
+        <p class="copyright">© <span id="year"></span> UmbrellaTech (آمبرلاتک) — چتر تکنولوژی برای پروژه‌های شما <span class="lat" dir="ltr" style="opacity:.7;">// developed by Armin</span></p>
+    </footer>
+
+    <!-- ===== دکمه پلی ===== -->
+    <button id="playBtn" class="music-btn" aria-label="پخش یا توقف">
+        <i class="fas fa-play"></i>
+    </button>
+    <audio id="audioPlayer" src="music.mp3" preload="none" playsinline></audio>
+
+    <!-- ===== اسکریپت ===== -->
+    <script src="script.js"></script>
+</body>
+</html>
